@@ -1,4 +1,4 @@
-# Hi there, I'm Soroush 👋
+# Hi there, I'm zweny 👋
 
 ### Front-End Developer | React & Next.js Enthusiast
 
