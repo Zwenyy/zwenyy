@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Zweny 👋
 
-<!--
-**Zwenyy/zwenyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Developer | React & Next.js Enthusiast
 
-Here are some ideas to get you started:
+🎓 Electrical Engineering Student
+💻 Passionate about building modern web applications
+🚀 Currently learning **Next.js, TypeScript, and full-stack development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+* React
+* Next.js
+* JavaScript / TypeScript
+* Tailwind CSS
+* HTML & CSS
+* Git & GitHub
+
+---
