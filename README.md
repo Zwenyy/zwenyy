@@ -1,20 +1,22 @@
-# Hi there, I'm Zweny 👋
+# Hi there, I'm Soroush 👋
 
 ### Front-End Developer | React & Next.js Enthusiast
 
-🎓 Electrical Engineering Student
-💻 Passionate about building modern web applications
-🚀 Currently learning **Next.js, TypeScript, and full-stack development**
+🎓 Electrical Engineering Student  
+💻 Passionate about modern web development
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Tech Stack
 
-* React
-* Next.js
-* JavaScript / TypeScript
-* Tailwind CSS
-* HTML & CSS
-* Git & GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,git,github,vscode" />
+</p>
 
+---
+
+## 📚 Currently Learning
+
+- TypeScript
+- Full-stack development
 ---
