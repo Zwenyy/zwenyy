@@ -7,7 +7,7 @@
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,git,github,vscode" />
@@ -15,7 +15,7 @@
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - TypeScript
 - Full-stack development
