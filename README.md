@@ -17,7 +17,6 @@
 
 ## Currently Learning
 
-- TypeScript
 - Full-stack development
 ---
 ## Contact Me
